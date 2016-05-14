@@ -1,0 +1,1 @@
+GFWList syntax originated from [ABP filters](https://adblockplus.org/filters).
