@@ -14,6 +14,7 @@ It will **NOT** match (replace `www` with any subdomain):
 `https://www.example.com`  
 `https://example.com.co`  
 
+Same applied to `|https://example.com`.
 
 * `||`: Stands for matching specific URI, in such a case, no need to write down scheme, e.g. `||example.com` will match (replace `www` with any subdomain):
 
@@ -30,3 +31,13 @@ It will **NOT** match:
 `https://example.com.co`  
 
 _Note that ABP supports `||example.com/sample` to block ADs in both HTTP and HTTPS, but GFWList doesn't absorb this._
+
+* `!`: Stands for comments. Line started with `!` means **NOTHING**. This is often useful for rules which need to be kept for future use, or statements for some purposes, examples:
+
+`! Checksum: ...`
+`!---------`
+`!---`
+`!###`
+`!!`
+
+_Note: Any characters after `!` are treated as **NOTHING** irrespective of how tricky, convoluted and far extended, they will **NOT** be parsed if in one line, but in order to keep the list sorted and regular, GFWList uses a variety of different comment styles._
