@@ -41,3 +41,21 @@ _Note that ABP supports `||example.com/sample` to block ADs in both HTTP and HTT
 `!!`
 
 _Note: Any characters after `!` are treated as **NOTHING** irrespective of how tricky, convoluted and far extended, they will **NOT** be parsed if in one line, but in order to keep the list sorted and regular, GFWList uses a variety of different comment styles._
+
+* `@@`: Stands for whitelist rules. Although GFWList was designed to conform to the GFW mechanisms, it still has consideration of whitelist since sometimes there are some exceptions under special circumstances. Take a look at this:
+
+`.example.com`
+`@@|http://sub.example.com`
+
+It means `example.com` is suffering a block while `http://sub.example.com` is not brought in.
+
+Imagine there is a domain `example.org`, it has 8 subdomains, and 7 of them are blocked due to whatever reason, only `sub.example.org` is available. In such a case, rules can be written as:
+
+`.example.org`
+`.example.org`
+`.example.org`
+`.example.org`
+`.example.org`
+
+
+_Note that usually `|` is subsequent `@@` rules ._
