@@ -1,0 +1,7 @@
+* GFWList should cover all Tier-1 ISPs in China. 
+
+This means GFWList maintainers must have international Internet access within CHINANET, CHINA169, CMNET, CERNET and CSTNET.
+
+* GFWList should improve support on Tier-2 ISPs, but may become another list.
+
+* GFWList doesn't support Tier-3 ISPs.
