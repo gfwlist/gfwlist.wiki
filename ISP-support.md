@@ -8,4 +8,4 @@ An example of viewing your current ISP is via `bgp.he.net`: ![](http://i.imgur.c
 
 * GFWList doesn't support Tier-3 ISPs.
 
-\*: CMNET has its own firewall and it's difficult to maintain list working for it. We've decided to drop support of it.
+**\*: CMNET has its own firewall and it's difficult to maintain list working for it. We've decided to drop support of it.**
