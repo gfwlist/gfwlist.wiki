@@ -7,6 +7,9 @@ GFWList can't cover everything as expected, due to reasons we have left some rul
 
 2. `||origin-a.akamaihd.net` and `||origin-b.akamaihd.net`. EA uses _Akamai CDN_ to deliver Origin contents, such as **Origin client** download, adding this rule will shorten the download time.
 
+# Microsoft Office
+TBD
+
 # Streaming
 * Twitch:
 
