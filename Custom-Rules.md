@@ -1,5 +1,7 @@
 GFWList can't cover everything as expected, due to reasons we have left some rules behind, if you believe these additional rules let you work/surf/play smoothly, consider adding them by yourself!
 
+**Caution: Once you have added `||akamaihd.net` into custom rules, make sure you have sufficient bandwidth.**
+
 # Gaming
 * Steam (**WARNING: Normally Steam will redirect your connection to 8686c.com which is powered by ChinaNetCenter (网宿). If you still encounter connection problems, please try switching your account region. Or, just adding `||akamaihd.net`, `||steamcommunity.com`, `||steamcontent.com`, `||steampowered.com`, `||steamstatic.com`, `||steamusercontent.com` if you don't want to read below**):
 
