@@ -19,12 +19,13 @@ GFWList can't cover everything as expected, due to reasons we have left some rul
 
 ***
 
-* Electronic Arts (**Just adding `||akamaihd.net` if you don't want to read below**):
+* Electronic Arts (**Just adding `||akamaihd.net` and `||ea.i.lithium.com` if you don't want to read below**):
 
 1. `||eaassets-a.akamaihd.net`, `||eaassets01-a.akamaihd.net`, `||eaassets02-a.akamaihd.net`, `||eaassets03-a.akamaihd.net` and `||eaassets04-a.akamaihd.net`. EA uses _Akamai CDN_ to deliver contents, such as by launching **Battlefield 4** you need to open web browser to continue, adding this rule will shorten the loading time.
 
 2. `||origin-a.akamaihd.net` and `||origin-b.akamaihd.net`. EA uses _Akamai CDN_ to deliver Origin contents, such as **Origin client** download, adding this rule will shorten the download time.
 
+3. `||ea.i.lithium.com`. EA uses this platform for Answer HQ, but this domain uses EdgeCast CDN which has been interfered seriously.
 
 # Microsoft Office
 TBD
