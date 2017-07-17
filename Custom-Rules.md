@@ -44,3 +44,9 @@ TBD
 5. `||vod*-ttvnw.akamaized.net`: Akamai CDN for Twitch VOD.
 
 _4 and 5 can be condensed into ||akamaized.net but beware of bandwidth outage_
+
+* Eurosport
+
+As eurosport.com is redirected to eurosport.qq.com, Tencent seemingly obviates the need for browsing the original website from mainland China. Hence if you have such a desire to view it without such "redirect", please manually add this to your custom rules list:
+
+`||eurosport.com`: Whole site of Eurosport.
