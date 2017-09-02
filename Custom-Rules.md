@@ -27,6 +27,11 @@ GFWList can't cover everything as expected, due to reasons we have left some rul
 
 3. `||ea.i.lithium.com`. EA uses this platform for Answer HQ, but this domain uses EdgeCast CDN which has been interfered seriously.
 
+***
+* BATTLEGROUND
+
+1. `||front.battlegroundsgame.com`. Add this into custom rules(Amazon S3).
+
 # Microsoft Office
 TBD
 
