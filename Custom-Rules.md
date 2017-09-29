@@ -48,6 +48,8 @@ TBD
 
 5. `||vod*-ttvnw.akamaized.net`: Akamai CDN for Twitch VOD.
 
+6. `||twitchcdn.net`
+
 _4 and 5 can be condensed into ||akamaized.net but beware of bandwidth outage_
 
 * Eurosport
