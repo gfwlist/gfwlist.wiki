@@ -50,6 +50,8 @@ TBD
 
 6. `||twitchcdn.net`
 
+7. `||twitchsvc.net`
+
 _4 and 5 can be condensed into ||akamaized.net but beware of bandwidth outage_
 
 * Eurosport
