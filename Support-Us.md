@@ -1,1 +1,1 @@
-If you intend to support maintenance of GFWList, please support the members directly. Just skim through [this](https://github.com/gfwlist/gfwlist/graphs/contributors).
+If you intend to support maintenance of GFWList, eithor by money or by warm regards, please support the members directly. Just skim through [this](https://github.com/gfwlist/gfwlist/graphs/contributors).
