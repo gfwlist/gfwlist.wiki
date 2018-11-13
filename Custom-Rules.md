@@ -38,17 +38,17 @@ TBD
 # Streaming
 * Twitch:
 
-1. `||hls.ttvnw.net`: Streaming CDN for Twitch (HTTP Live Streaming).
+<s>1. `||hls.ttvnw.net`: Streaming CDN for Twitch (HTTP Live Streaming).</s>
 
-2. `||jtvnw.net`: Static CDN for Justin (Acquired by Twitch in 2014).
+<s>2. `||jtvnw.net`: Static CDN for Justin (Acquired by Twitch in 2014).</s>
 
-3. `||twitch.tv`: Twitch main website.
+<s>3. `||twitch.tv`: Twitch main website.</s>
 
 4. `||live*-ttvnw.akamaized.net`: Akamai CDN for Twitch LIVE.
 
 5. `||vod*-ttvnw.akamaized.net`: Akamai CDN for Twitch VOD.
 
-6. `||twitchcdn.net`
+<s>6. `||twitchcdn.net`</s>
 
 7. `||twitchsvc.net`
 
