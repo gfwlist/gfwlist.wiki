@@ -27,7 +27,7 @@ The following list is the **TODO** of this project, we are not dead yet:
 ##### Online services:
 * http://www.17ce.com/
 * http://www.webkaka.com/
-* http://ping.chinaz.com/
+* http://ping.chinaz.com/ (does not support URL with "taiwan" keyword, which is replaced by "**")
 * http://ping.pe/
 * http://ce.baidu.com/index/guance
 * http://www.ipip.net/
